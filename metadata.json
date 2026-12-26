@@ -1,0 +1,6 @@
+{
+  "name": "PulseAPI",
+  "description": "A developer REST API client for testing HTTP endpoints with custom headers, query parameters, auth, JSON payloads, live response inspection, and local request history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
